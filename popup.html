@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Discord Auto-Translator</title>
+    <link rel="stylesheet" href="popup.css">
+  </head>
+  <body>
+    <main>
+      <header>
+        <img src="icons/icon-32.png" alt="">
+        <div>
+          <h1>Discord Translator</h1>
+          <p>Pick source and output targets.</p>
+        </div>
+      </header>
+
+      <section class="panel">
+        <label>Translate from</label>
+        <select id="sourceLanguage" aria-label="Source language"></select>
+      </section>
+
+      <section class="panel">
+        <label>Quick output</label>
+        <div class="segmented" role="group" aria-label="Output mode">
+          <button id="primaryMode" type="button">English</button>
+          <button id="secondaryMode" type="button">Vietnamese</button>
+        </div>
+      </section>
+
+      <section class="panel targets">
+        <div class="target-row">
+          <label for="primaryLanguage">Primary</label>
+          <select id="primaryLanguage"></select>
+        </div>
+        <div class="target-row">
+          <label for="secondaryLanguage">Secondary</label>
+          <select id="secondaryLanguage"></select>
+        </div>
+      </section>
+
+      <section class="shortcut-summary">
+        <div>
+          <span>Open</span>
+          <strong id="openPopupShortcut">Not set</strong>
+        </div>
+        <div>
+          <span>Toggle</span>
+          <strong id="toggleShortcut">Not set</strong>
+        </div>
+        <button id="shortcutsButton" type="button">Change shortcuts</button>
+      </section>
+    </main>
+    <script src="popup.js"></script>
+  </body>
+</html>

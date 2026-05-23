@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Discord Translator Shortcuts</title>
+    <link rel="stylesheet" href="shortcuts.css">
+  </head>
+  <body>
+    <main>
+      <header>
+        <img src="icons/icon-48.png" alt="">
+        <div>
+          <h1>Keyboard Shortcuts</h1>
+          <p>Chrome controls shortcut assignment. Open Chrome shortcut settings to edit them.</p>
+        </div>
+      </header>
+
+      <section class="commands">
+        <article>
+          <span>Open popup</span>
+          <strong id="openPopupShortcut">Not set</strong>
+        </article>
+        <article>
+          <span>Toggle Primary / Secondary</span>
+          <strong id="toggleShortcut">Not set</strong>
+        </article>
+      </section>
+
+      <button id="openShortcutSettings" type="button">Open Chrome Shortcut Settings</button>
+      <p class="note">If Chrome blocks opening the settings page, go to <code>chrome://extensions/shortcuts</code> manually.</p>
+    </main>
+    <script src="shortcuts.js"></script>
+  </body>
+</html>
